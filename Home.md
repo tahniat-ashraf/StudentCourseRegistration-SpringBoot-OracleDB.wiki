@@ -1,1 +1,1 @@
-Welcome to the StudentCourseRegistration-SpringBoot-OracleDB wiki!![](http://imgur.com/a/ihKuO)
+Welcome to the StudentCourseRegistration-SpringBoot-OracleDB wiki!!
